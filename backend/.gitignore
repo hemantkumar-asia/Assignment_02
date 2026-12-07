@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment variables (keep .env.example)
+.env
+.env.local
+.env.*.local
+
+# Runtime uploads, generated data & logs
+uploads/
+data/
+logs/
+*.log
+npm-debug.log*
+
+# Test & coverage outputs
+coverage/
+.vitest/
+test-results/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db

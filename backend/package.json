@@ -1,0 +1,28 @@
+{
+  "name": "smartspend-backend-mern",
+  "version": "1.0.0",
+  "description": "SmartSpend Payment & Credit Card Statement Analyzer — MERN Stack MVC Backend (Express + Mongoose + MongoDB)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node scripts/seed.js",
+    "migrate:from-pg": "node scripts/migrate-pg-to-mongo.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "decimal.js": "^10.5.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "fastest-levenshtein": "^1.0.16",
+    "mongoose": "^8.13.0",
+    "multer": "^2.0.0",
+    "pdf-parse": "^2.4.5",
+    "xlsx": "^0.18.5",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.1",
+    "vitest": "^3.1.4"
+  }
+}
